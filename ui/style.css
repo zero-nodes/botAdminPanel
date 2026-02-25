@@ -1,0 +1,19 @@
+.message-right {
+    /* Градиент сверху вниз, от светлого к темному синему */
+    background-image: linear-gradient(to bottom, #5e49f0, #4e38da);
+    
+    border-radius: 20px 20px 0px 20px;
+    padding: 10px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    color: white; /* чтобы текст был читаем */
+}
+
+.message-left {
+    /* Градиент сверху вниз, от светлого к темному синему */
+    background-image: linear-gradient(to bottom, #5e49f0, #4e38da);
+    
+    border-radius: 20px 20px 20px 0px;
+    padding: 10px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    color: white; /* чтобы текст был читаем */
+}
